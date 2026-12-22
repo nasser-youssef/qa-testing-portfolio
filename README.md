@@ -1,5 +1,7 @@
 # QA testing portfolio - Sauce Demo
 
+![manual](https://img.shields.io/badge/manual_testing-0D1117?style=flat-square) ![cases](https://img.shields.io/badge/test_cases-20-0D1117?style=flat-square) ![defects](https://img.shields.io/badge/defects-5-0D1117?style=flat-square) ![Jira](https://img.shields.io/badge/Jira-0D1117?style=flat-square&logo=jira&logoColor=00E5FF)
+
 A complete manual test cycle I ran on [Sauce Demo](https://www.saucedemo.com), the public demo shop Sauce Labs publishes for practising testing. It covers login, the product list, sorting, the cart and the whole checkout journey.
 
 | Document | What it holds |
